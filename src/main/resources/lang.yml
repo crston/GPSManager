@@ -1,0 +1,13 @@
+messages:
+  prefix: "&8[&bGPS&8] &7"
+  reload_success: "&a리로드를 완료했습니다"
+  gps_started_other: "&b%player% &f님에게 &b%name%&f 안내를 시작합니다"
+  gps_stopped_other: "&b%player% &f님에게 안내를 종료합니다"
+  gps_arrived: "&a목표 지점에 도착했습니다"
+  gps_wrong_world: "&c다른 월드에 있어 종료되었습니다"
+  bossbar_format: "&f남은 거리: &b%distance%&f 블록"
+  loc_added: "&b%name%&a 위치를 저장 완료 하였습니다"
+  loc_removed: "&b%name%&c 위치를 삭제 완료 하였습니다"
+  loc_list: "&f목록: &b"
+  loc_not_found: "&c위치가 존재하지 않습니다"
+  player_not_found: "&c플레이어가 존재하지 않습니다"
